@@ -13,7 +13,7 @@ Dubte de com mostrar el resultat
 Dubte sobre sortida
 - hi ha casos que em fa 60:00:00, i el seguent fa 01:01:00
 El resultat mitja es correcte, tot i que puntualment es incorrecte
-> posible sol, no cada segon envii senyal, o envia a principal, o envia a minuts (mai als 2 simultaniament)
+- posible sol, no cada segon envii senyal, o envia a principal, o envia a minuts (mai als 2 simultaniament)
 
 Com faig el init_contador ???
 
